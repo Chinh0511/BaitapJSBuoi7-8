@@ -1,0 +1,166 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:"Segoe UI",Tahoma,Geneva,Verdana,sans-serif;
+    background:linear-gradient(135deg,#eef4ff,#dff6ef);
+    min-height:100vh;
+}
+
+.container{
+    max-width:960px;
+}
+
+/* ==========================
+    INPUT
+========================== */
+
+.input-number{
+    height:50px;
+    border-radius:14px;
+    border:none;
+    padding:0 20px;
+    font-size:18px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.input-number:focus{
+    box-shadow:0 0 0 .2rem rgba(80,120,255,.25);
+    border:none;
+}
+
+/* ==========================
+    BUTTON
+========================== */
+
+.btn-main{
+    background:#4b6be0;
+    color:#fff;
+    border:none;
+    padding:12px 40px;
+    border-radius:40px;
+    font-size:20px;
+    transition:.3s;
+    box-shadow:0 8px 18px rgba(75,107,224,.25);
+}
+
+.btn-main:hover{
+    background:#3557d6;
+    color:#fff;
+    transform:translateY(-2px);
+}
+
+.btn-main:active{
+    transform:scale(.97);
+}
+
+/* ==========================
+    RESULT
+========================== */
+
+.result-box{
+    width:100%;
+    min-height:72px;
+    padding:18px 22px;
+    background:#dff2ea;
+    border:1px solid #bcd8cf;
+    border-radius:6px;
+    font-size:20px;
+    color:#222;
+    display:flex;
+    align-items:center;
+    word-break:break-word;
+}
+
+.result-box span{
+    margin-left:10px;
+    font-weight:600;
+}
+
+/* ==========================
+    ACCORDION
+========================== */
+
+.accordion{
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    border-radius:8px;
+    overflow:hidden;
+}
+
+.accordion-item{
+    border:1px solid #e5e5e5;
+}
+
+.accordion-button{
+    background:#fff;
+    font-size:18px;
+    padding:18px 24px;
+}
+
+.accordion-button:not(.collapsed){
+    background:#eaf2ff;
+    color:#0d6efd;
+    box-shadow:none;
+}
+
+.accordion-button:focus{
+    box-shadow:none;
+}
+
+.accordion-body{
+    padding:30px;
+}
+
+/* ==========================
+    NUMBER
+========================== */
+
+.badge-number{
+    width:24px;
+    height:24px;
+    background:#0d6efd;
+    color:#fff;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    font-size:14px;
+    font-weight:bold;
+    margin-right:12px;
+}
+
+/* ==========================
+    FORM
+========================== */
+
+.form-control{
+    height:48px;
+    border-radius:10px;
+}
+
+.form-control:focus{
+    box-shadow:0 0 0 .2rem rgba(80,120,255,.2);
+}
+
+/* ==========================
+    MOBILE
+========================== */
+
+@media(max-width:768px){
+
+    .btn-main{
+        width:100%;
+        font-size:18px;
+    }
+
+    .accordion-body{
+        padding:20px;
+    }
+
+    .result-box{
+        font-size:18px;
+    }
+
+}
